@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "cantina-api",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": ["run", "--project", "CantinaOrders", "--launch-profile", "http"],
+      "port": 5080
+    },
+    {
+      "name": "static-site",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "5090", "--directory", "static-site"],
+      "port": 5090
+    }
+  ]
+}

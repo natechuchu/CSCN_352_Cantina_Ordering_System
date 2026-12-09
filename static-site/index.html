@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu · Cantina</title>
+  <meta name="description" content="Drinks and food menu for the cantina at Outer Rim Refueling & Refreshment.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600&family=Orbitron:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <strong>THE <span>CANTINA</span></strong>
+        <small>Outer Rim Refueling &amp; Refreshment</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Menu</a>
+      <a href="visit.html">Visit</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <p class="eyebrow">Cantina Operations</p>
+      <h1>Menu</h1>
+      <p class="lede">Cold drinks and hot food for pilots, crews and travelers stopping to refuel. Order from your server droid at the table.</p>
+    </div>
+
+    <!-- Same items and prices as the MenuItems table seeded by CantinaOrders/CantinaDb.cs.
+         Prices are in Galactic credits (&xi;). -->
+    <div class="board">
+      <section class="card" aria-labelledby="drinks">
+        <h2 class="section-title" id="drinks">Drinks <small>Served chilled</small></h2>
+        <ul class="menu">
+          <li>
+            <span class="menu-name">Blue Milk</span>
+            <span class="menu-price">&xi;4.50</span>
+            <span class="menu-desc">Sweet, creamy and cold. A moisture-farm classic.</span>
+          </li>
+          <li>
+            <span class="menu-name">Jawa Juice</span>
+            <span class="menu-price">&xi;5.00</span>
+            <span class="menu-desc">Tangy fruit blend over crushed ice.</span>
+          </li>
+          <li>
+            <span class="menu-name">Corellian Ale</span>
+            <span class="menu-price">&xi;7.00</span>
+            <span class="menu-desc">Amber ale with a smooth, malty finish.</span>
+          </li>
+          <li>
+            <span class="menu-name">Tatooine Sunset <span class="tag">House pick</span></span>
+            <span class="menu-price">&xi;9.50</span>
+            <span class="menu-desc">Layered citrus and spice, two suns in a glass.</span>
+          </li>
+          <li>
+            <span class="menu-name">Spotchka</span>
+            <span class="menu-price">&xi;8.00</span>
+            <span class="menu-desc">Bright, glowing and a little fizzy.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" aria-labelledby="food">
+        <h2 class="section-title" id="food">Food <small>From the galley</small></h2>
+        <ul class="menu">
+          <li>
+            <span class="menu-name">Bantha Burger <span class="tag">House pick</span></span>
+            <span class="menu-price">&xi;14.00</span>
+            <span class="menu-desc">Thick grilled patty, toasted bun, galley fries.</span>
+          </li>
+          <li>
+            <span class="menu-name">Ronto Wrap</span>
+            <span class="menu-price">&xi;11.50</span>
+            <span class="menu-desc">Roasted meat and crunchy slaw in warm flatbread.</span>
+          </li>
+          <li>
+            <span class="menu-name">Nerf Nuggets</span>
+            <span class="menu-price">&xi;9.00</span>
+            <span class="menu-desc">Crispy bites with smoky dipping sauce.</span>
+          </li>
+          <li>
+            <span class="menu-name">Mynock Wings</span>
+            <span class="menu-price">&xi;10.50</span>
+            <span class="menu-desc">Glazed and fiery. Mind the heat.</span>
+          </li>
+          <li>
+            <span class="menu-name">Dewback Ribs</span>
+            <span class="menu-price">&xi;18.00</span>
+            <span class="menu-desc">Slow-smoked rack, big enough to share.</span>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <p class="notice"><strong>Paying?</strong> Your server will close out your table when you're ready. Payment is taken at the host stand by the entrance.</p>
+  </main>
+
+  <footer class="footer">Outer Rim Refueling &amp; Refreshment · Cantina Operations · Hosted on Azure Static Web Apps</footer>
+</body>
+</html>
